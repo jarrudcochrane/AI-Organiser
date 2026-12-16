@@ -1,0 +1,13 @@
+Title: Weekly team standup
+Date: 2026-12-14
+
+Attendees: Thandi, Sipho, Lerato, Jarrud
+
+Quick catch-up on the website relaunch. The staging site is mostly ready, but the contact form still fails on mobile and the client is nervous about the launch date.
+
+- Thandi will send the updated quote to Acme by Friday.
+- Sipho to fix the mobile contact form bug. This is blocking the launch, so it is urgent.
+- Lerato needs to book the venue for the launch event before 18 December.
+- Review the privacy policy wording (Jarrud)
+- Action: Thandi and Lerato to draft the launch announcement for next Wednesday.
+- We agreed the launch moves to January if the form is not fixed. Nice to have: update the footer links when someone has time.

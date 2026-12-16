@@ -1,0 +1,12 @@
+Title: Client call - onboarding portal
+Date: 2026-12-15
+
+Call with Nomsa from Brightwave about the onboarding portal. She likes the first prototype but wants the dashboard simplified and is worried about data privacy for customer records. We discussed hosting options and did not settle on one. The budget is fixed so any extra features will need a separate quote.
+
+Next steps:
+1. Prepare a one-page overview of how customer data is stored and protected
+2. Send Nomsa two simplified dashboard layouts by 2026-12-21
+3. Schedule a follow-up call for the week after next
+4. @Sipho to check whether the hosting provider has a South African region
+
+Maybe look at adding single sign-on later, if budget allows.
